@@ -40,4 +40,4 @@ Memberships and collected messages are saved locally. **Remember session** encry
 
 ## License
 
-XA Discord Explorer is licensed under the [Apache License 2.0](LICENSE). Bundled dependencies retain their [respective licenses](third_party/sources.txt).
+XA Discord Explorer is licensed under [AGPL-3.0-or-later](LICENSE). Bundled dependencies retain their [respective licenses](third_party/sources.txt).
